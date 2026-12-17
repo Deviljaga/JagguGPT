@@ -1,0 +1,15 @@
+# Java build files
+BACKEND/target/
+
+# IDE files
+BACKEND/.idea/
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log

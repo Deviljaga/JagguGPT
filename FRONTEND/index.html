@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JagguGPT - AI Assistant</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <!-- Highlight.js theme -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css">
+
+    <!-- Markdown parser -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <!-- Code highlighting -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+
+    <!-- Safe Markdown rendering -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.2.6/purify.min.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">✦</div>
+            <span>JagguGPT</span>
+            <button class="close-sidebar" id="closeSidebar">×</button>
+        </div>
+
+        <button class="new-chat" id="newChat">
+            <span>＋</span> New Chat
+        </button>
+
+        <div class="sidebar-section">
+            <p class="section-title">YOUR CHATS</p>
+            <div id="chatHistory" class="chat-history">
+                <p class="empty-history">Your conversations appear here.</p>
+            </div>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">J</div>
+                <div>
+                    <h4>JagguGPT User</h4>
+                    <p>Personal Assistant</p>
+                </div>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- Main content -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div class="topbar-left">
+                <button class="icon-btn menu-btn" id="menuBtn">☰</button>
+
+                <div>
+                    <h3>JagguGPT</h3>
+                    <p class="status">
+                        <span class="status-dot"></span>
+                        <span id="connectionStatus">Connecting...</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="topbar-right">
+                <button class="icon-btn" id="clearChat" title="Clear chat">↻</button>
+            </div>
+
+        </header>
+
+        <!-- Messages -->
+        <section class="messages-area" id="messages">
+
+            <div class="welcome-screen" id="welcomeScreen">
+
+                <div class="welcome-icon">
+                    <span>✦</span>
+                </div>
+
+                <h1>How can I help you?</h1>
+
+                <p>Your ideas, questions and creativity start here.</p>
+
+                <div class="suggestion-grid">
+
+                    <button class="suggestion-card"
+                            data-prompt="Explain Java Spring Boot">
+                        <span>⌘</span>
+                        <strong>Learn Java</strong>
+                        <small>Understand programming concepts</small>
+                    </button>
+
+                    <button class="suggestion-card"
+                            data-prompt="Give me a project idea using Spring Boot">
+                        <span>⚡</span>
+                        <strong>Build a project</strong>
+                        <small>Explore software development ideas</small>
+                    </button>
+
+                    <button class="suggestion-card"
+                            data-prompt="Explain DSA with an easy example">
+                        <span>◈</span>
+                        <strong>Practice DSA</strong>
+                        <small>Improve problem-solving skills</small>
+                    </button>
+
+                    <button class="suggestion-card"
+                            data-prompt="What are the latest technologies in backend development?">
+                        <span>✧</span>
+                        <strong>Explore technology</strong>
+                        <small>Discover new technologies</small>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Input -->
+        <footer class="input-section">
+
+            <form id="chatForm" class="input-box">
+
+                <textarea
+                    id="userInput"
+                    placeholder="Message JagguGPT..."
+                    rows="1"
+                    autocomplete="off"
+                    required
+                ></textarea>
+
+                <div class="input-bottom">
+
+                    <span class="input-hint">AI can make mistakes. Verify important information.</span>
+
+                    <button type="submit" class="send-btn" id="sendBtn">
+                        ↑
+                    </button>
+
+                </div>
+
+            </form>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
